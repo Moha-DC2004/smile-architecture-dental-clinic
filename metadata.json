@@ -1,0 +1,6 @@
+{
+  "name": "Smile Architect Dental Clinic",
+  "description": "Online appointment booking and clinic management website for Smile Architect Dental Clinic in Jayanagar, Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
